@@ -12,6 +12,294 @@
     "using-superpowers-0-1-0": {
       "version": "1.0.0",
       "installedAt": 1777288410277
+    },
+    "design": {
+      "version": "1.0.0",
+      "installedAt": 1777290481329
+    },
+    "book-writing": {
+      "version": "1.0.0",
+      "installedAt": 1777290539383
+    },
+    "security-audit": {
+      "version": "1.0.0",
+      "installedAt": 1777290540189
+    },
+    "marketing-strategy-pmm": {
+      "version": "2.1.1",
+      "installedAt": 1777290540371
+    },
+    "explain-code": {
+      "version": "1.0.0",
+      "installedAt": 1777290543031
+    },
+    "copywriting": {
+      "version": "0.1.0",
+      "installedAt": 1777290543550
+    },
+    "video-generation": {
+      "version": "1.0.1",
+      "installedAt": 1777290544959
+    },
+    "article-writing": {
+      "version": "1.0.0",
+      "installedAt": 1777290547841
+    },
+    "master-marketing": {
+      "version": "1.0.1",
+      "installedAt": 1777290548192
+    },
+    "image-generation": {
+      "version": "1.0.3",
+      "installedAt": 1777290549005
+    },
+    "business-writing": {
+      "version": "0.1.0",
+      "installedAt": 1777290554988
+    },
+    "git-advanced-workflows": {
+      "version": "1.0.0",
+      "installedAt": 1777290598772
+    },
+    "storytelling": {
+      "version": "1.0.0",
+      "installedAt": 1777290599413
+    },
+    "feishu-doc-writing": {
+      "version": "1.0.0",
+      "installedAt": 1777290599419
+    },
+    "code-review-excellence": {
+      "version": "1.0.0",
+      "installedAt": 1777290599784
+    },
+    "marketing-analytics": {
+      "version": "1.0.0",
+      "installedAt": 1777290668374
+    },
+    "internet-marketing": {
+      "version": "1.0.0",
+      "installedAt": 1777290668764
+    },
+    "news-writing": {
+      "version": "1.0.0",
+      "installedAt": 1777290668787
+    },
+    "culture": {
+      "version": "1.0.0",
+      "installedAt": 1777290672090
+    },
+    "video-editing": {
+      "version": "0.1.0",
+      "installedAt": 1777290672180
+    },
+    "music-generation": {
+      "version": "1.0.0",
+      "installedAt": 1777290672257
+    },
+    "ui-design": {
+      "version": "1.0.0",
+      "installedAt": 1777290675892
+    },
+    "data-analysis": {
+      "version": "1.0.2",
+      "installedAt": 1777290675989
+    },
+    "api-development": {
+      "version": "1.0.0",
+      "installedAt": 1777290719321
+    },
+    "seo-optimization": {
+      "version": "0.1.0",
+      "installedAt": 1777290719405
+    },
+    "database-design": {
+      "version": "2.0.0",
+      "installedAt": 1777290719605
+    },
+    "requirements-analysis": {
+      "version": "1.0.0",
+      "installedAt": 1777290719834
+    },
+    "campaign-planning": {
+      "version": "0.1.0",
+      "installedAt": 1777290719944
+    },
+    "content-strategy": {
+      "version": "0.1.0",
+      "installedAt": 1777290720582
+    },
+    "graphic-design": {
+      "version": "1.0.0",
+      "installedAt": 1777290720731
+    },
+    "branding": {
+      "version": "1.0.0",
+      "installedAt": 1777290720824
+    },
+    "social-media-marketing": {
+      "version": "0.1.0",
+      "installedAt": 1777290720926
+    },
+    "business-plan": {
+      "version": "0.1.0",
+      "installedAt": 1777290721548
+    },
+    "game-development": {
+      "version": "1.0.0",
+      "installedAt": 1777290721755
+    },
+    "business-intelligence": {
+      "version": "1.0.0",
+      "installedAt": 1777290724629
+    },
+    "project-planning": {
+      "version": "1.0.0",
+      "installedAt": 1777290727083
+    },
+    "conversion-optimization": {
+      "version": "1.1.1",
+      "installedAt": 1777290778915
+    },
+    "customer-retention": {
+      "version": "0.1.0",
+      "installedAt": 1777290778976
+    },
+    "go-to-market": {
+      "version": "0.1.0",
+      "installedAt": 1777290778977
+    },
+    "product-launch": {
+      "version": "0.1.0",
+      "installedAt": 1777290779041
+    },
+    "consumer-insights": {
+      "version": "1.0.0",
+      "installedAt": 1777290779117
+    },
+    "media-relations": {
+      "version": "0.1.0",
+      "installedAt": 1777290779430
+    },
+    "system-design": {
+      "version": "1.0.0",
+      "installedAt": 1777290779521
+    },
+    "GDPR-compliance": {
+      "version": "1.0.0",
+      "installedAt": 1777290779570
+    },
+    "security-hardening": {
+      "version": "1.0.0",
+      "installedAt": 1777290779853
+    },
+    "influencer-marketing": {
+      "version": "1.0.0",
+      "installedAt": 1777290779976
+    },
+    "content-calendar": {
+      "version": "1.0.1",
+      "installedAt": 1777290780829
+    },
+    "go-to-market-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777290780860
+    },
+    "microservices": {
+      "version": "1.0.0",
+      "installedAt": 1777290781214
+    },
+    "affiliate-marketing": {
+      "version": "1.0.0",
+      "installedAt": 1777290781676
+    },
+    "financial-planning": {
+      "version": "0.1.0",
+      "installedAt": 1777290795975
+    },
+    "clean-code": {
+      "version": "1.0.0",
+      "installedAt": 1777290838498
+    },
+    "E2E-testing": {
+      "version": "1.0.0",
+      "installedAt": 1777290838677
+    },
+    "API-design": {
+      "version": "1.0.0",
+      "installedAt": 1777290838949
+    },
+    "change-management": {
+      "version": "2.1.1",
+      "installedAt": 1777290839175
+    },
+    "design-patterns": {
+      "version": "1.0.0",
+      "installedAt": 1777290839251
+    },
+    "scenario-planning": {
+      "version": "1.0.2",
+      "installedAt": 1777290839456
+    },
+    "business-model-canvas": {
+      "version": "0.1.0",
+      "installedAt": 1777290839472
+    },
+    "testing-strategy": {
+      "version": "1.0.0",
+      "installedAt": 1777290840286
+    },
+    "competitive-intelligence": {
+      "version": "1.0.0",
+      "installedAt": 1777290840544
+    },
+    "tax-planning": {
+      "version": "1.0.1",
+      "installedAt": 1777290840822
+    },
+    "SWOT-analysis": {
+      "version": "1.0.0",
+      "installedAt": 1777290841006
+    },
+    "load-testing": {
+      "version": "1.0.0",
+      "installedAt": 1777290844655
+    },
+    "threat-modeling": {
+      "version": "1.0.0",
+      "installedAt": 1777290846317
+    },
+    "security-review": {
+      "version": "1.0.0",
+      "installedAt": 1777290850318
+    },
+    "secrets-management": {
+      "version": "1.0.0",
+      "installedAt": 1777290857397
+    },
+    "pitch-deck": {
+      "version": "2.3.6",
+      "installedAt": 1777290899275
+    },
+    "distribution-channels": {
+      "version": "1.1.0",
+      "installedAt": 1777290899782
+    },
+    "risk-matrix": {
+      "version": "1.0.0",
+      "installedAt": 1777290959297
+    },
+    "crisis-communication": {
+      "version": "1.0.0",
+      "installedAt": 1777290959419
+    },
+    "podcast-marketing": {
+      "version": "1.0.1",
+      "installedAt": 1777290964954
+    },
+    "objection-handling": {
+      "version": "1.0.0",
+      "installedAt": 1777291019135
     }
   }
 }
