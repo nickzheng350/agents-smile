@@ -300,6 +300,10 @@
     "objection-handling": {
       "version": "1.0.0",
       "installedAt": 1777291019135
+    },
+    "press-release": {
+      "version": "2.0.0",
+      "installedAt": 1777291149828
     }
   }
 }
